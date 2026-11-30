@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>高精高速组件 / 高精高速子件 NCR 未关闭明细 — 2026-11-30 08:40</title>
+<title>高精高速组件 / 高精高速子件 NCR 未关闭明细 — 2026-11-30 08:56</title>
 <style>
   :root {
     --bg: #f5f6f8; --card-bg: #fff; --text: #2c3e50; --text-secondary: #7f8c8d;
@@ -64,15 +64,15 @@
 <div class="header">
   <h1>高精高速组件 / 高精高速子件 — 未关闭 NCR 明细</h1>
   <div class="meta">
-    <span><span class="dot live"></span> 数据更新：2026-11-30 08:40</span>
-    <span>NCR 总条数：0</span>
+    <span><span class="dot live"></span> 数据更新：2026-11-30 08:56</span>
+    <span>NCR 总条数：25</span>
     <span>数据来源：非风产品交付 NCR 跟踪</span>
   </div>
 </div>
 
 <div class="stats">
   <div class="stat-card gaojing">
-    <div class="num" id="statGaojing">0</div>
+    <div class="num" id="statGaojing">25</div>
     <div class="label">高精高速组件 NCR</div>
   </div>
   <div class="stat-card zijian">
@@ -80,13 +80,13 @@
     <div class="label">高精高速子件 NCR</div>
   </div>
   <div class="stat-card total">
-    <div class="num" id="statTotal">0</div>
+    <div class="num" id="statTotal">25</div>
     <div class="label">合计</div>
   </div>
 </div>
 
 <div class="section">
-  <h2><span class="badge gaojing">高精高速组件</span> 未关闭 NCR（<span id="countGaojing">0</span> 条）</h2>
+  <h2><span class="badge gaojing">高精高速组件</span> 未关闭 NCR（<span id="countGaojing">25</span> 条）</h2>
   <div class="table-wrap">
     <table id="tableGaojing">
       <thead>
@@ -133,7 +133,7 @@
 </div>
 
 <script>
-const DATA = {"gaojing": [], "zijian": []};
+const DATA = {"gaojing": [{"xuhao": "1", "bianma": "C01196449", "name": "低速齿轮轴#", "kehu": "513009", "ncr": "AAB891", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/eea0c7f9-7d8c-4865-8607-06d1706aae80?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:徐浩; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "4", "bianma": "C01300474", "name": "大齿轮组件", "kehu": "51202007", "ncr": "YW748-11", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/3171a12e-47d6-4835-9287-b25dc718d971?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:徐浩; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "23", "bianma": "C01196107", "name": "低速小齿轮组件", "kehu": "021097", "ncr": "YZ262-7", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/8dfd09eb-6f58-4b35-b6f6-f1c2eacdfdee?additional_query={}", "time": "2026-11-28", "approver": "李桂成", "nodeowner": "提交节点:李桂成; 判定初步结果:金益; 判定最终结果:袁胜; 最终结果确认:马苏豫; 判定最终结果:袁胜; 最终结果确认:马苏豫; 评审委员会评审流程:待处理; 报废实物处理流程:待处理; 质量定责改善:张友谊; 确认结果并完成MES操作:李桂成"}, {"xuhao": "24", "bianma": "C01196109", "name": "高速小齿轮组件", "kehu": "021097", "ncr": "无零件号", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/000f6a1f-6d53-4d90-b66c-3887a0dbe946?additional_query={}", "time": "2026-11-23", "approver": "袁胜", "nodeowner": "提交节点:刘磊; 判定初步结果:金益; 判定最终结果:袁胜"}, {"xuhao": "25", "bianma": "C01196293", "name": "低速齿轮轴", "kehu": "021097", "ncr": "XR364", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/39340a60-61dd-4147-87fc-78cee207d076?additional_query={}", "time": "2026-10-14", "approver": "金益", "nodeowner": "提交节点:黄宇恒; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "26", "bianma": "C01196347", "name": "高速齿轮轴组件", "kehu": "021097", "ncr": "YW689-18", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/04f7b02f-7794-4334-808b-166349088e6d?additional_query={}", "time": "2026-11-16", "approver": "金益", "nodeowner": "提交节点:徐浩; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "27", "bianma": "C01196347", "name": "高速齿轮轴组件", "kehu": "021097", "ncr": "YW689-3", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/06670ada-4603-4c06-97b1-d8b427fc4fbb?additional_query={}", "time": "2026-11-16", "approver": "金益", "nodeowner": "提交节点:徐浩; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "28", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-1", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/506c0850-e071-4b62-932d-4287e756bcb7?additional_query={}", "time": "2026-11-27", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "29", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-10", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/e60e7d1b-1c9a-45c8-bc5c-4ca06ab83fba?additional_query={}", "time": "2026-11-27", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "30", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-5", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/00f70054-9608-4c7d-b1e6-69844328f820?additional_query={}", "time": "2026-11-27", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "31", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YN859-2", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/0a58fe6a-2f94-4768-bec3-65ef5d47262e?additional_query={}", "time": "2026-11-27", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "32", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-8", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/0f16df98-cc01-4243-8136-20e3954b4baa?additional_query={}", "time": "2026-11-27", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "33", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YN859-1", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/0de7168a-61d2-4fb6-8e68-ec57ac746b29?additional_query={}", "time": "2026-11-28", "approver": "张谦", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 判定最终结果:袁胜/沈雨菁; 判定最终结果:沈雨菁; 最终结果确认:马苏豫; 评审委员会评审流程:待处理; 报废实物处理流程:待处理; 质量定责改善:张友谊; 纠正预防整改流程:待处理; 确认结果并完成MES操作:张谦; 结束:待处理"}, {"xuhao": "34", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-6", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/cff368c4-1284-4a1d-afd8-bbd526a476ed?additional_query={}", "time": "2026-11-27", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "35", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-9", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/23b853e5-e562-476e-a71d-28440879b175?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "36", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-3", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/9db5cee7-c6fa-4aa0-92ec-b97493695b9b?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "37", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YN859-3", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/3869d59f-4c66-4616-b78b-3f932d49ff9d?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "38", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YJ971-2", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/cc6930e3-3b97-448e-a9f3-23d33122c25c?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "39", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YJ971-1", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/efbe62ca-8ea4-4a78-a849-90ece09e720e?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "40", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-2", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/33aae546-d1f8-4ed0-b93b-0e0de6b31454?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "41", "bianma": "C01196221", "name": "齿轮轴", "kehu": "51202007", "ncr": "YP101-11", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/dce6a6bb-558d-4ed6-a0a4-6c40f989e7fc?additional_query={}", "time": "2026-11-28", "approver": "金益", "nodeowner": "提交节点:张谦; 判定初步结果:金益; 返工返修流程:待处理"}, {"xuhao": "42", "bianma": "C01196337", "name": "齿轮轴", "kehu": "51202007", "ncr": "AAC198-3", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/6feb767d-b9ce-43fa-9686-1f63f6c92f88?additional_query={}", "time": "2026-11-24", "approver": "泮战侠", "nodeowner": "提交节点:陈斌; 判定初步结果:刘佳伟; 判定最终结果:佘吉楼/翟定荣; 判定最终结果:翟定荣; 最终结果确认:泮战侠; 返工返修流程:待处理"}, {"xuhao": "43", "bianma": "C01196337", "name": "齿轮轴", "kehu": "51202007", "ncr": "AAC199-1", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/6feb767d-b9ce-43fa-9686-1f63f6c92f88?additional_query={}", "time": "2026-11-24", "approver": "泮战侠", "nodeowner": "提交节点:陈斌; 判定初步结果:刘佳伟; 判定最终结果:佘吉楼/翟定荣; 判定最终结果:翟定荣; 最终结果确认:泮战侠; 返工返修流程:待处理"}, {"xuhao": "44", "bianma": "C01196337", "name": "齿轮轴", "kehu": "51202007", "ncr": "AAC198-2", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/6feb767d-b9ce-43fa-9686-1f63f6c92f88?additional_query={}", "time": "2026-11-24", "approver": "泮战侠", "nodeowner": "提交节点:陈斌; 判定初步结果:刘佳伟; 判定最终结果:佘吉楼/翟定荣; 判定最终结果:翟定荣; 最终结果确认:泮战侠; 返工返修流程:待处理"}, {"xuhao": "45", "bianma": "C01196337", "name": "齿轮轴", "kehu": "51202007", "ncr": "AAC198-1", "link": "https://oa.szapmc.com/apps/desktop/process/app_4knz4afkjv/6feb767d-b9ce-43fa-9686-1f63f6c92f88?additional_query={}", "time": "2026-11-24", "approver": "泮战侠", "nodeowner": "提交节点:陈斌; 判定初步结果:刘佳伟; 判定最终结果:佘吉楼/翟定荣; 判定最终结果:翟定荣; 最终结果确认:泮战侠; 返工返修流程:待处理"}], "zijian": []};
 
 function getApproverTag(approver) {
   if (!approver) return '<span class="tag empty">未分配</span>';
