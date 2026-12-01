@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>全部 NCR 未关闭明细 — 2026-12-01 07:32</title>
+<title>全部 NCR 未关闭明细 — 2026-12-01 08:26</title>
 <style>
   :root {
     --bg: #f5f6f8; --card-bg: #fff; --text: #2c3e50; --text-secondary: #7f8c8d;
@@ -52,9 +52,6 @@
   .tag.flow { background:#e3f2fd; color:#1565c0; }
   .tag.warn { background:#fff3e0; color:#e65100; }
   .tag.empty { background:#f5f5f5; color:#9e9e9e; }
-  .nodeowner { display:inline-block; max-width:340px; line-height:1.7; }
-  .nodeowner .no-item { display:block; font-size:11px; color:#555; border-bottom:1px dotted #ddd; padding:1px 0; }
-  .nodeowner .no-item:last-child { border-bottom:none; }
   .cat-tag { display:inline-block; padding:2px 10px; border-radius:12px; font-size:12px; font-weight:600; color:#fff; }
   .cat-tag.gaojing { background: var(--gaojing-badge); }
   .cat-tag.zijian { background: var(--zijian-badge); }
@@ -71,7 +68,7 @@
 <div class="header">
   <h1>全部 NCR 未关闭明细</h1>
   <div class="meta">
-    <span><span class="dot live"></span> 数据更新：2026-12-01 07:32</span>
+    <span><span class="dot live"></span> 数据更新：2026-12-01 08:26</span>
     <span>NCR 总条数：49</span>
     <span>数据来源：非风产品交付 NCR 跟踪</span>
   </div>
@@ -109,8 +106,7 @@
           <th onclick="sortTable('tableAll',4)">客户</th>
           <th onclick="sortTable('tableAll',5)">零件号</th>
           <th onclick="sortTable('tableAll',6)">当前审批人</th>
-          <th class="hide-mobile">节点责任人</th>
-          <th onclick="sortTable('tableAll',8)" class="hide-mobile">创建时间</th>
+          <th onclick="sortTable('tableAll',7)" class="hide-mobile">创建时间</th>
         </tr>
       </thead>
       <tbody id="tbodyAll"></tbody>
@@ -139,13 +135,6 @@ function getCatBadge(cat) {
   return '<span class="cat-tag other">' + display + '</span>';
 }
 
-function fmtNodeOwner(no) {
-  if (!no) return '<span class="tag empty">--</span>';
-  var parts = no.split('; ');
-  return '<span class="nodeowner" title="' + no.replace(/"/g,'&quot;') + '">' +
-    parts.map(function(p){ return '<span class="no-item">' + p + '</span>'; }).join('') + '</span>';
-}
-
 function renderTable(tbodyId, data) {
   var tbody = document.getElementById(tbodyId);
   tbody.innerHTML = data.map(function(r, i) {
@@ -157,7 +146,6 @@ function renderTable(tbodyId, data) {
       '<td>' + r.kehu + '</td>' +
       '<td class="ncr"><a href="' + r.link + '" target="_blank" title="打开OA">' + r.ncr + '</a></td>' +
       '<td>' + getApproverTag(r.approver) + '</td>' +
-      '<td class="hide-mobile">' + fmtNodeOwner(r.nodeowner) + '</td>' +
       '<td class="hide-mobile">' + r.time + '</td>' +
       '</tr>';
   }).join('');
