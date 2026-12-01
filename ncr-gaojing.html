@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>高精高速组件 / 高精高速子件 NCR 未关闭明细 — 2026-12-01 07:32</title>
+<title>高精高速组件 / 高精高速子件 NCR 未关闭明细 — 2026-12-01 08:25</title>
 <style>
   :root {
     --bg: #f5f6f8; --card-bg: #fff; --text: #2c3e50; --text-secondary: #7f8c8d;
@@ -49,9 +49,6 @@
   .tag.flow { background:#e3f2fd; color:#1565c0; }
   .tag.warn { background:#fff3e0; color:#e65100; }
   .tag.empty { background:#f5f5f5; color:#9e9e9e; }
-  .nodeowner { display:inline-block; max-width:340px; line-height:1.7; }
-  .nodeowner .no-item { display:block; font-size:11px; color:#555; border-bottom:1px dotted #ddd; padding:1px 0; }
-  .nodeowner .no-item:last-child { border-bottom:none; }
   .footer { text-align:center; color:var(--text-secondary); font-size:12px; padding:16px; }
   @media (max-width:768px) {
     body { padding:10px; } .header, .section { padding:16px; }
@@ -64,7 +61,7 @@
 <div class="header">
   <h1>高精高速组件 / 高精高速子件 — 未关闭 NCR 明细</h1>
   <div class="meta">
-    <span><span class="dot live"></span> 数据更新：2026-12-01 07:32</span>
+    <span><span class="dot live"></span> 数据更新：2026-12-01 08:25</span>
     <span>NCR 总条数：24</span>
     <span>数据来源：非风产品交付 NCR 跟踪</span>
   </div>
@@ -97,8 +94,7 @@
           <th onclick="sortTable('tableGaojing',3)">客户</th>
           <th onclick="sortTable('tableGaojing',4)">零件号</th>
           <th onclick="sortTable('tableGaojing',5)">当前审批人</th>
-          <th class="hide-mobile">节点责任人</th>
-          <th onclick="sortTable('tableGaojing',7)" class="hide-mobile">创建时间</th>
+          <th onclick="sortTable('tableGaojing',6)" class="hide-mobile">创建时间</th>
         </tr>
       </thead>
       <tbody id="tbodyGaojing"></tbody>
@@ -118,8 +114,7 @@
           <th onclick="sortTable('tableZijian',3)">客户</th>
           <th onclick="sortTable('tableZijian',4)">零件号</th>
           <th onclick="sortTable('tableZijian',5)">当前审批人</th>
-          <th class="hide-mobile">节点责任人</th>
-          <th onclick="sortTable('tableZijian',7)" class="hide-mobile">创建时间</th>
+          <th onclick="sortTable('tableZijian',6)" class="hide-mobile">创建时间</th>
         </tr>
       </thead>
       <tbody id="tbodyZijian"></tbody>
@@ -141,13 +136,6 @@ function getApproverTag(approver) {
   return '<span class="tag person">' + approver + '</span>';
 }
 
-function fmtNodeOwner(no) {
-  if (!no) return '<span class="tag empty">--</span>';
-  var parts = no.split('; ');
-  return '<span class="nodeowner" title="' + no.replace(/"/g,'&quot;') + '">' +
-    parts.map(function(p){ return '<span class="no-item">' + p + '</span>'; }).join('') + '</span>';
-}
-
 function renderTable(tbodyId, data) {
   var tbody = document.getElementById(tbodyId);
   tbody.innerHTML = data.map(function(r, i) {
@@ -158,7 +146,6 @@ function renderTable(tbodyId, data) {
       '<td>' + r.kehu + '</td>' +
       '<td class="ncr"><a href="' + r.link + '" target="_blank" title="打开OA">' + r.ncr + '</a></td>' +
       '<td>' + getApproverTag(r.approver) + '</td>' +
-      '<td class="hide-mobile">' + fmtNodeOwner(r.nodeowner) + '</td>' +
       '<td class="hide-mobile">' + r.time + '</td>' +
       '</tr>';
   }).join('');
