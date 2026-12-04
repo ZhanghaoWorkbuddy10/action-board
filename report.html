@@ -80,14 +80,14 @@
 <body>
 <div class="container">
     <h1>瓶颈工序分析报告</h1>
-    <p class="subtitle">非风产品跟踪V2 — 生成时间：2026-12-03 08:21</p>
-    <p class="method-note">数据来源：<b>需求明细全部在制记录</b>（含标准等待时间内的物料，不再仅取慢速物料）；待加工工序取「剩余工序」链首道，等待时长按「时间」字段至今日计算。<br>分析口径：以<b>各设备前待加工数量</b>为核心，识别当前时点瓶颈设备；并按"待加工工序"统计待加工批次数/等待时长识别瓶颈工序。 设备映射来源：工序任务分解目录（28 个版本合并＋新品评估），可定位设备 126/173 批（72.8%）</p>
-    <p class="method-note" style="color:#e67e22;">⚠️ 已剔除等待天数&gt;60天的异常数据 7 款（疑似系统未及时处理 / 实物丢失等特殊情况），不纳入本次分析</p>
+    <p class="subtitle">非风产品跟踪V2 — 生成时间：2026-12-04 08:19</p>
+    <p class="method-note">数据来源：<b>需求明细全部在制记录</b>（含标准等待时间内的物料，不再仅取慢速物料）；待加工工序取「剩余工序」链首道，等待时长按「时间」字段至今日计算。<br>分析口径：以<b>各设备前待加工数量</b>为核心，识别当前时点瓶颈设备；并按"待加工工序"统计待加工批次数/等待时长识别瓶颈工序。 设备映射来源：工序任务分解目录（28 个版本合并＋新品评估），可定位设备 117/172 批（68.0%）</p>
+    <p class="method-note" style="color:#e67e22;">⚠️ 已剔除等待天数&gt;60天的异常数据 6 款（疑似系统未及时处理 / 实物丢失等特殊情况），不纳入本次分析</p>
     
     <div class="summary-cards">
         <div class="card alert">
-            <div class="num">128</div>
-            <div class="num-sub">（待加工批次 173 条）</div>
+            <div class="num">122</div>
+            <div class="num-sub">（待加工批次 172 条）</div>
             <div class="label">在制待加工（去重编码）</div>
         </div>
         <div class="card warn">
@@ -95,8 +95,8 @@
             <div class="label">涉及待加工工序数</div>
         </div>
         <div class="card">
-            <div class="num">492</div>
-            <div class="num-sub">（总记录 621 条）</div>
+            <div class="num">400</div>
+            <div class="num-sub">（总记录 506 条）</div>
             <div class="label">需求明细（去重编码）</div>
         </div>
     </div>
@@ -112,52 +112,52 @@
         <tr>
             <td class="num-cell"><b>1</b></td>
             <td class="proc-name">🔴 精车</td>
-            <td class="num-cell">29<span class="unit">批</span></td>
-            <td class="num-cell">141<span class="unit">件</span></td>
-            <td class="num-cell">7.3<span class="unit">天</span></td>
-            <td class="num-cell">29<span class="unit">天</span></td>
-            <td class="num-cell">21<span class="unit">款</span></td>
-            <td class="num-cell score">341.0</td>
+            <td class="num-cell">34<span class="unit">批</span></td>
+            <td class="num-cell">139<span class="unit">件</span></td>
+            <td class="num-cell">4.8<span class="unit">天</span></td>
+            <td class="num-cell">30<span class="unit">天</span></td>
+            <td class="num-cell">20<span class="unit">款</span></td>
+            <td class="num-cell score">384.3</td>
         </tr>
         <tr>
             <td class="num-cell"><b>2</b></td>
             <td class="proc-name">🔴 磨齿</td>
-            <td class="num-cell">17<span class="unit">批</span></td>
-            <td class="num-cell">79<span class="unit">件</span></td>
-            <td class="num-cell">7.1<span class="unit">天</span></td>
-            <td class="num-cell">37<span class="unit">天</span></td>
-            <td class="num-cell">14<span class="unit">款</span></td>
-            <td class="num-cell score">228.2</td>
+            <td class="num-cell">12<span class="unit">批</span></td>
+            <td class="num-cell">54<span class="unit">件</span></td>
+            <td class="num-cell">7.3<span class="unit">天</span></td>
+            <td class="num-cell">39<span class="unit">天</span></td>
+            <td class="num-cell">13<span class="unit">款</span></td>
+            <td class="num-cell score">181.0</td>
         </tr>
         <tr>
             <td class="num-cell"><b>3</b></td>
-            <td class="proc-name">🔴 精车2</td>
-            <td class="num-cell">6<span class="unit">批</span></td>
-            <td class="num-cell">7<span class="unit">件</span></td>
-            <td class="num-cell">19.8<span class="unit">天</span></td>
-            <td class="num-cell">38<span class="unit">天</span></td>
-            <td class="num-cell">9<span class="unit">款</span></td>
-            <td class="num-cell score">157.5</td>
+            <td class="proc-name">🔴 外圆磨</td>
+            <td class="num-cell">13<span class="unit">批</span></td>
+            <td class="num-cell">47<span class="unit">件</span></td>
+            <td class="num-cell">5.9<span class="unit">天</span></td>
+            <td class="num-cell">19<span class="unit">天</span></td>
+            <td class="num-cell">8<span class="unit">款</span></td>
+            <td class="num-cell score">166.8</td>
         </tr>
         <tr>
             <td class="num-cell"><b>4</b></td>
-            <td class="proc-name">🔴 加工中心</td>
-            <td class="num-cell">8<span class="unit">批</span></td>
-            <td class="num-cell">26<span class="unit">件</span></td>
-            <td class="num-cell">9.6<span class="unit">天</span></td>
-            <td class="num-cell">38<span class="unit">天</span></td>
-            <td class="num-cell">12<span class="unit">款</span></td>
-            <td class="num-cell score">146.9</td>
+            <td class="proc-name">🔴 精车2</td>
+            <td class="num-cell">5<span class="unit">批</span></td>
+            <td class="num-cell">6<span class="unit">件</span></td>
+            <td class="num-cell">17.4<span class="unit">天</span></td>
+            <td class="num-cell">39<span class="unit">天</span></td>
+            <td class="num-cell">7<span class="unit">款</span></td>
+            <td class="num-cell score">141.2</td>
         </tr>
         <tr>
             <td class="num-cell"><b>5</b></td>
-            <td class="proc-name">🔴 滚齿</td>
-            <td class="num-cell">9<span class="unit">批</span></td>
-            <td class="num-cell">19<span class="unit">件</span></td>
-            <td class="num-cell">5.7<span class="unit">天</span></td>
-            <td class="num-cell">38<span class="unit">天</span></td>
-            <td class="num-cell">13<span class="unit">款</span></td>
-            <td class="num-cell score">145.0</td>
+            <td class="proc-name">🔴 加工中心</td>
+            <td class="num-cell">7<span class="unit">批</span></td>
+            <td class="num-cell">18<span class="unit">件</span></td>
+            <td class="num-cell">10.7<span class="unit">天</span></td>
+            <td class="num-cell">39<span class="unit">天</span></td>
+            <td class="num-cell">11<span class="unit">款</span></td>
+            <td class="num-cell score">141.1</td>
         </tr></tbody>
         </table>
     </div>
@@ -168,16 +168,16 @@
             <div class="detail-header">
                 <span class="rank-badge" style="background:#e74c3c">1</span>
                 <strong class="detail-title">精车</strong>
-                <span class="detail-score">瓶颈评分 341.0</span>
+                <span class="detail-score">瓶颈评分 384.3</span>
             </div>
             <div class="detail-stats">
-                <span class="stat"><b>29</b> 批次等待</span>
-                <span class="stat">平均等待 <b>7.3</b> 天</span>
-                <span class="stat">最长 <b>29</b> 天</span>
-                <span class="stat">当前在加工 <b>21</b> 款</span>
+                <span class="stat"><b>34</b> 批次等待</span>
+                <span class="stat">平均等待 <b>4.8</b> 天</span>
+                <span class="stat">最长 <b>30</b> 天</span>
+                <span class="stat">当前在加工 <b>20</b> 款</span>
             </div>
-            <div class="detail-from">上道工序来源：调质(14款)、清理喷丸(8款)、齿检仪检测(2款)、强力喷丸(1款)、氮化(1款)</div>
-            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>C26/C30</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>C26/C30</td><td>56</td></tr><tr class=""><td>C03</td><td>25</td></tr><tr class=""><td>Z-C01</td><td>18</td></tr><tr class=""><td>C06</td><td>18</td></tr><tr class=""><td>C20</td><td>13</td></tr><tr class=""><td>C28</td><td>6</td></tr><tr class=""><td>C24</td><td>3</td></tr><tr class=""><td>C27</td><td>2</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
+            <div class="detail-from">上道工序来源：调质(15款)、清理喷丸(8款)、强力喷丸(4款)、粗车(2款)、氮化(1款)</div>
+            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>C26/C30</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>C26/C30</td><td>37</td></tr><tr class=""><td>Z-C01</td><td>35</td></tr><tr class=""><td>C03</td><td>25</td></tr><tr class=""><td>C20</td><td>16</td></tr><tr class=""><td>C06</td><td>14</td></tr><tr class=""><td>C28</td><td>6</td></tr><tr class=""><td>C27</td><td>2</td></tr><tr class=""><td>C15</td><td>2</td></tr><tr class=""><td>C24</td><td>2</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
             <div class="detail-table-wrap">
             <table class="detail-table">
                 <thead><tr><th>存货编码</th><th>存货名称</th><th>产品分类</th><th>当前工序</th><th>等待天数</th><th>在制件数</th></tr></thead>
@@ -187,31 +187,15 @@
                     <td>齿轮轴</td>
                     <td class="cat-高精高速">高精高速</td>
                     <td>调质</td>
-                    <td class="wait-high">29天</td>
-                    <td>6</td>
-                </tr>
-                <tr>
-                    <td>C01196274</td>
-                    <td>端面齿轴</td>
-                    <td class="cat-高精高速">高精高速</td>
-                    <td>深冷处理</td>
-                    <td class="wait-high">23天</td>
-                    <td>1</td>
-                </tr>
-                <tr>
-                    <td>C07000106</td>
-                    <td>轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>调质</td>
-                    <td class="wait-high">22天</td>
-                    <td>5</td>
+                    <td class="wait-high">30天</td>
+                    <td>2</td>
                 </tr>
                 <tr>
                     <td>C01196294</td>
                     <td>高速齿轮轴</td>
                     <td class="cat-高精高速">高精高速</td>
                     <td>清理喷丸2</td>
-                    <td class="wait-high">21天</td>
+                    <td class="wait-high">22天</td>
                     <td>1</td>
                 </tr>
                 <tr>
@@ -219,47 +203,23 @@
                     <td>大齿轮</td>
                     <td class="cat-子件">子件</td>
                     <td>调质</td>
-                    <td class="wait-high">18天</td>
-                    <td>5</td>
-                </tr>
-                <tr>
-                    <td>C07000067</td>
-                    <td>输入轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>调质</td>
-                    <td class="wait-mid">14天</td>
-                    <td>5</td>
-                </tr>
-                <tr>
-                    <td>C07000067</td>
-                    <td>输入轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>调质</td>
-                    <td class="wait-mid">14天</td>
-                    <td>4</td>
+                    <td class="wait-high">19天</td>
+                    <td>3</td>
                 </tr>
                 <tr>
                     <td>C01300508</td>
                     <td>大齿轮</td>
                     <td class="cat-子件">子件</td>
                     <td>调质</td>
-                    <td class="wait-mid">14天</td>
+                    <td class="wait-high">15天</td>
                     <td>1</td>
-                </tr>
-                <tr>
-                    <td>CC092680</td>
-                    <td>齿轮（右）</td>
-                    <td class="cat-油气">油气</td>
-                    <td>强力喷丸</td>
-                    <td class="wait-low">6天</td>
-                    <td>3</td>
                 </tr>
                 <tr>
                     <td>C01196463</td>
                     <td>高速齿轮轴21</td>
                     <td class="cat-子件">子件</td>
                     <td>调质</td>
-                    <td class="wait-low">5天</td>
+                    <td class="wait-low">6天</td>
                     <td>3</td>
                 </tr>
                 <tr>
@@ -267,7 +227,7 @@
                     <td>低速齿轮轴45</td>
                     <td class="cat-子件">子件</td>
                     <td>调质</td>
-                    <td class="wait-low">5天</td>
+                    <td class="wait-low">6天</td>
                     <td>2</td>
                 </tr>
                 <tr>
@@ -275,7 +235,7 @@
                     <td>高速齿轮轴32</td>
                     <td class="cat-子件">子件</td>
                     <td>调质</td>
-                    <td class="wait-low">5天</td>
+                    <td class="wait-low">6天</td>
                     <td>2</td>
                 </tr>
                 <tr>
@@ -283,7 +243,7 @@
                     <td>推力环45</td>
                     <td class="cat-子件">子件</td>
                     <td>调质</td>
-                    <td class="wait-low">3天</td>
+                    <td class="wait-low">4天</td>
                     <td>4</td>
                 </tr>
                 <tr>
@@ -291,15 +251,23 @@
                     <td>推力环32</td>
                     <td class="cat-子件">子件</td>
                     <td>调质</td>
-                    <td class="wait-low">3天</td>
+                    <td class="wait-low">4天</td>
                     <td>4</td>
+                </tr>
+                <tr>
+                    <td>C01196337</td>
+                    <td>齿轮轴</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>调质</td>
+                    <td class="wait-low">4天</td>
+                    <td>9</td>
                 </tr>
                 <tr>
                     <td>C01196395</td>
                     <td>齿轮轴</td>
                     <td class="cat-高精高速">高精高速</td>
                     <td>调质</td>
-                    <td class="wait-low">3天</td>
+                    <td class="wait-low">4天</td>
                     <td>4</td>
                 </tr>
                 <tr>
@@ -307,71 +275,7 @@
                     <td>大齿轮</td>
                     <td class="cat-子件">子件</td>
                     <td>渗碳</td>
-                    <td class="wait-low">3天</td>
-                    <td>3</td>
-                </tr>
-                <tr>
-                    <td>C01196337</td>
-                    <td>齿轮轴</td>
-                    <td class="cat-高精高速">高精高速</td>
-                    <td>调质</td>
-                    <td class="wait-low">3天</td>
-                    <td>14</td>
-                </tr>
-                <tr>
-                    <td>CC093216</td>
-                    <td>小齿轮轴</td>
-                    <td class="cat-油气">油气</td>
-                    <td>清理喷丸</td>
-                    <td class="wait-low">2天</td>
-                    <td>4</td>
-                </tr>
-                <tr>
-                    <td>B0100267</td>
-                    <td>低速组件</td>
-                    <td class="cat-子件">子件</td>
-                    <td>齿检仪检测</td>
-                    <td class="wait-low">2天</td>
-                    <td>2</td>
-                </tr>
-                <tr>
-                    <td>B0100268</td>
-                    <td>高速组件</td>
-                    <td class="cat-子件">子件</td>
-                    <td>齿检仪检测</td>
-                    <td class="wait-low">2天</td>
-                    <td>1</td>
-                </tr>
-                <tr>
-                    <td>C01310062</td>
-                    <td>薄齿圈</td>
-                    <td class="cat-子件">子件</td>
-                    <td>清理喷丸</td>
-                    <td class="wait-low">2天</td>
-                    <td>3</td>
-                </tr>
-                <tr>
-                    <td>C01310063</td>
-                    <td>厚齿圈</td>
-                    <td class="cat-子件">子件</td>
-                    <td>清理喷丸</td>
-                    <td class="wait-low">2天</td>
-                    <td>3</td>
-                </tr>
-                <tr>
-                    <td>C01196278</td>
-                    <td>高速轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>清理喷丸</td>
-                    <td class="wait-low">2天</td>
-                    <td>3</td>
-                </tr>
-                <tr>
-                    <td>C01196280</td>
-                    <td>高速轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>清理喷丸</td>
-                    <td class="wait-low">2天</td>
+                    <td class="wait-low">4天</td>
                     <td>3</td>
                 </tr>
                 <tr>
@@ -379,23 +283,71 @@
                     <td>小齿轮轴</td>
                     <td class="cat-油气">油气</td>
                     <td>清理喷丸</td>
-                    <td class="wait-low">2天</td>
-                    <td>18</td>
+                    <td class="wait-low">3天</td>
+                    <td>14</td>
                 </tr>
                 <tr>
                     <td>CC091023</td>
                     <td>大齿轮</td>
                     <td class="cat-油气">油气</td>
                     <td>清理喷丸</td>
-                    <td class="wait-low">2天</td>
+                    <td class="wait-low">3天</td>
                     <td>21</td>
+                </tr>
+                <tr>
+                    <td>CC093216</td>
+                    <td>小齿轮轴</td>
+                    <td class="cat-油气">油气</td>
+                    <td>清理喷丸</td>
+                    <td class="wait-low">3天</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>C01310062</td>
+                    <td>薄齿圈</td>
+                    <td class="cat-子件">子件</td>
+                    <td>清理喷丸</td>
+                    <td class="wait-low">3天</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>C01310063</td>
+                    <td>厚齿圈</td>
+                    <td class="cat-子件">子件</td>
+                    <td>清理喷丸</td>
+                    <td class="wait-low">3天</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>C01196278</td>
+                    <td>高速轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>清理喷丸</td>
+                    <td class="wait-low">3天</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>C01196280</td>
+                    <td>高速轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>清理喷丸</td>
+                    <td class="wait-low">3天</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>B0100268</td>
+                    <td>高速组件</td>
+                    <td class="cat-齿轮箱-高精">齿轮箱-高精</td>
+                    <td>齿检仪检测</td>
+                    <td class="wait-low">3天</td>
+                    <td>1</td>
                 </tr>
                 <tr>
                     <td>XY06108</td>
                     <td>中间级太阳轮</td>
                     <td class="cat-齿轮箱-普通">齿轮箱-普通</td>
                     <td>清理喷丸</td>
-                    <td class="wait-low">2天</td>
+                    <td class="wait-low">3天</td>
                     <td>10</td>
                 </tr>
                 <tr>
@@ -403,35 +355,123 @@
                     <td>薄壁齿圈</td>
                     <td class="cat-散单">散单</td>
                     <td>氮化</td>
+                    <td class="wait-low">2天</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>C01300569</td>
+                    <td>大齿轮</td>
+                    <td class="cat-子件">子件</td>
+                    <td>强力喷丸</td>
                     <td class="wait-low">1天</td>
                     <td>2</td>
                 </tr>
                 <tr>
-                    <td>C01300009</td>
-                    <td>大齿轮</td>
+                    <td>C14006279</td>
+                    <td>推力环21</td>
                     <td class="cat-子件">子件</td>
                     <td>调质</td>
                     <td class="wait-low">1天</td>
-                    <td>4</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>C07000077</td>
+                    <td>输入轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>调质</td>
+                    <td class="wait-low">1天</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>C01300579</td>
+                    <td>主齿轮</td>
+                    <td class="cat-子件">子件</td>
+                    <td>调质</td>
+                    <td class="wait-low">1天</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>CC090492</td>
+                    <td>齿轮</td>
+                    <td class="cat-散单">散单</td>
+                    <td>调质</td>
+                    <td class="wait-low">1天</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>CC092930</td>
+                    <td>齿轮</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>调质</td>
+                    <td class="wait-low">1天</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>CB093023-1</td>
+                    <td>小齿轮轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>深冷处理</td>
+                    <td class="wait-low">1天</td>
+                    <td>10</td>
+                </tr>
+                <tr>
+                    <td>C01300084</td>
+                    <td>大齿轮</td>
+                    <td class="cat-子件">子件</td>
+                    <td>粗车</td>
+                    <td class="wait-low">1天</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>CC092680</td>
+                    <td>齿轮（右）</td>
+                    <td class="cat-油气">油气</td>
+                    <td>强力喷丸</td>
+                    <td class="wait-low">1天</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>C01300084</td>
+                    <td>大齿轮</td>
+                    <td class="cat-子件">子件</td>
+                    <td>粗车</td>
+                    <td class="wait-low">0天</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>C01196450</td>
+                    <td>低速齿轮轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>强力喷丸</td>
+                    <td class="wait-low">0天</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>C01196451</td>
+                    <td>高速齿轮轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>强力喷丸</td>
+                    <td class="wait-low">0天</td>
+                    <td>2</td>
                 </tr></tbody>
             </table>
             </div>
-            <div class="detail-count">共 29 条明细</div>
+            <div class="detail-count">共 34 条明细</div>
         </div>
         <div class="detail-card rank-2">
             <div class="detail-header">
                 <span class="rank-badge" style="background:#f39c12">2</span>
                 <strong class="detail-title">磨齿</strong>
-                <span class="detail-score">瓶颈评分 228.2</span>
+                <span class="detail-score">瓶颈评分 181.0</span>
             </div>
             <div class="detail-stats">
-                <span class="stat"><b>17</b> 批次等待</span>
-                <span class="stat">平均等待 <b>7.1</b> 天</span>
-                <span class="stat">最长 <b>37</b> 天</span>
-                <span class="stat">当前在加工 <b>14</b> 款</span>
+                <span class="stat"><b>12</b> 批次等待</span>
+                <span class="stat">平均等待 <b>7.3</b> 天</span>
+                <span class="stat">最长 <b>39</b> 天</span>
+                <span class="stat">当前在加工 <b>13</b> 款</span>
             </div>
-            <div class="detail-from">上道工序来源：外圆磨2(5款)、立磨(4款)、外圆磨3(2款)、检测(1款)、外圆磨(1款)</div>
-            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>M14</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>M14</td><td>30</td></tr><tr class=""><td>M07</td><td>20</td></tr><tr class=""><td>M09</td><td>17</td></tr><tr class="dev-nm"><td>未指派</td><td>9</td></tr><tr class=""><td>M12</td><td>3</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
+            <div class="detail-from">上道工序来源：外圆磨2(3款)、立磨(3款)、外圆磨3(1款)、加工中心(1款)、精车2(1款)</div>
+            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>M14</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>M14</td><td>20</td></tr><tr class=""><td>M07</td><td>19</td></tr><tr class=""><td>M09</td><td>10</td></tr><tr class="dev-nm"><td>未指派</td><td>3</td></tr><tr class=""><td>M12</td><td>2</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
             <div class="detail-table-wrap">
             <table class="detail-table">
                 <thead><tr><th>存货编码</th><th>存货名称</th><th>产品分类</th><th>当前工序</th><th>等待天数</th><th>在制件数</th></tr></thead>
@@ -441,31 +481,15 @@
                     <td>高速齿轮轴</td>
                     <td class="cat-高精高速">高精高速</td>
                     <td>外圆磨4</td>
-                    <td class="wait-high">37天</td>
-                    <td>4</td>
-                </tr>
-                <tr>
-                    <td>C01196227</td>
-                    <td>齿轮轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>外圆磨2</td>
-                    <td class="wait-high">15天</td>
-                    <td>2</td>
-                </tr>
-                <tr>
-                    <td>C01196444</td>
-                    <td>高速齿轮轴27</td>
-                    <td class="cat-子件">子件</td>
-                    <td>外圆磨2</td>
-                    <td class="wait-mid">14天</td>
-                    <td>5</td>
+                    <td class="wait-high">39天</td>
+                    <td>1</td>
                 </tr>
                 <tr>
                     <td>C01196369</td>
                     <td>一二级高速轴</td>
                     <td class="cat-子件">子件</td>
                     <td>外圆磨3</td>
-                    <td class="wait-mid">13天</td>
+                    <td class="wait-mid">14天</td>
                     <td>3</td>
                 </tr>
                 <tr>
@@ -473,55 +497,23 @@
                     <td>三四级高速轴</td>
                     <td class="cat-子件">子件</td>
                     <td>外圆磨2</td>
-                    <td class="wait-mid">13天</td>
+                    <td class="wait-mid">14天</td>
                     <td>4</td>
-                </tr>
-                <tr>
-                    <td>C01216011</td>
-                    <td>中间级行星轮</td>
-                    <td class="cat-齿轮箱-普通">齿轮箱-普通</td>
-                    <td>立磨</td>
-                    <td class="wait-mid">7天</td>
-                    <td>2</td>
-                </tr>
-                <tr>
-                    <td>C01196449</td>
-                    <td>低速齿轮轴#</td>
-                    <td class="cat-高精高速">高精高速</td>
-                    <td>检测</td>
-                    <td class="wait-low">5天</td>
-                    <td>1</td>
                 </tr>
                 <tr>
                     <td>C01196428</td>
                     <td>低速齿轮轴43</td>
                     <td class="cat-子件">子件</td>
                     <td>外圆磨2</td>
-                    <td class="wait-low">3天</td>
+                    <td class="wait-low">4天</td>
                     <td>7</td>
-                </tr>
-                <tr>
-                    <td>C01196162</td>
-                    <td>齿轮轴</td>
-                    <td class="cat-油气">油气</td>
-                    <td>外圆磨</td>
-                    <td class="wait-low">2天</td>
-                    <td>7</td>
-                </tr>
-                <tr>
-                    <td>CC092680</td>
-                    <td>齿轮（右）</td>
-                    <td class="cat-油气">油气</td>
-                    <td>精车</td>
-                    <td class="wait-low">2天</td>
-                    <td>1</td>
                 </tr>
                 <tr>
                     <td>C01196439</td>
                     <td>低速齿轮轴46</td>
                     <td class="cat-子件">子件</td>
                     <td>外圆磨2</td>
-                    <td class="wait-low">2天</td>
+                    <td class="wait-low">3天</td>
                     <td>5</td>
                 </tr>
                 <tr>
@@ -529,39 +521,31 @@
                     <td>轴齿轮</td>
                     <td class="cat-散单">散单</td>
                     <td>加工中心</td>
-                    <td class="wait-low">2天</td>
-                    <td>15</td>
+                    <td class="wait-low">3天</td>
+                    <td>8</td>
                 </tr>
                 <tr>
-                    <td>C01300359</td>
-                    <td>主齿轮组</td>
-                    <td class="cat-高精高速">高精高速</td>
-                    <td>立磨</td>
-                    <td class="wait-low">1天</td>
-                    <td>2</td>
+                    <td>C01196162</td>
+                    <td>齿轮轴</td>
+                    <td class="cat-油气">油气</td>
+                    <td>外圆磨</td>
+                    <td class="wait-low">3天</td>
+                    <td>3</td>
                 </tr>
                 <tr>
                     <td>CC092467</td>
                     <td>花键轴</td>
                     <td class="cat-散单">散单</td>
                     <td>精车2</td>
-                    <td class="wait-low">1天</td>
-                    <td>7</td>
-                </tr>
-                <tr>
-                    <td>C01196406</td>
-                    <td>低速齿轮轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>外圆磨3</td>
-                    <td class="wait-low">1天</td>
-                    <td>2</td>
+                    <td class="wait-low">2天</td>
+                    <td>3</td>
                 </tr>
                 <tr>
                     <td>C01300223</td>
                     <td>大齿轮组件</td>
                     <td class="cat-高精高速">高精高速</td>
                     <td>立磨</td>
-                    <td class="wait-low">1天</td>
+                    <td class="wait-low">2天</td>
                     <td>10</td>
                 </tr>
                 <tr>
@@ -569,27 +553,169 @@
                     <td>输出齿轮B</td>
                     <td class="cat-齿轮箱-普通">齿轮箱-普通</td>
                     <td>立磨</td>
+                    <td class="wait-low">2天</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>C01300359</td>
+                    <td>主齿轮组</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>立磨</td>
+                    <td class="wait-low">1天</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>CC092680</td>
+                    <td>齿轮（右）</td>
+                    <td class="cat-油气">油气</td>
+                    <td>精车</td>
                     <td class="wait-low">1天</td>
                     <td>2</td>
                 </tr></tbody>
             </table>
             </div>
-            <div class="detail-count">共 17 条明细</div>
+            <div class="detail-count">共 12 条明细</div>
         </div>
         <div class="detail-card rank-3">
             <div class="detail-header">
                 <span class="rank-badge" style="background:#f39c12">3</span>
-                <strong class="detail-title">精车2</strong>
-                <span class="detail-score">瓶颈评分 157.5</span>
+                <strong class="detail-title">外圆磨</strong>
+                <span class="detail-score">瓶颈评分 166.8</span>
             </div>
             <div class="detail-stats">
-                <span class="stat"><b>6</b> 批次等待</span>
-                <span class="stat">平均等待 <b>19.8</b> 天</span>
-                <span class="stat">最长 <b>38</b> 天</span>
-                <span class="stat">当前在加工 <b>9</b> 款</span>
+                <span class="stat"><b>13</b> 批次等待</span>
+                <span class="stat">平均等待 <b>5.9</b> 天</span>
+                <span class="stat">最长 <b>19</b> 天</span>
+                <span class="stat">当前在加工 <b>8</b> 款</span>
             </div>
-            <div class="detail-from">上道工序来源：氮化(3款)、清理喷丸2(1款)、强力喷丸(1款)、电镀(1款)</div>
-            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>C26/C30</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>C26/C30</td><td>4</td></tr><tr class=""><td>C19</td><td>2</td></tr><tr class=""><td>C09</td><td>1</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
+            <div class="detail-from">上道工序来源：精车(7款)、氮化(2款)、研磨(2款)、装配(1款)、滚齿(1款)</div>
+            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>Z60/Z61</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>Z60/Z61</td><td>32</td></tr><tr class=""><td>Z12</td><td>7</td></tr><tr class=""><td>Z53</td><td>7</td></tr><tr class=""><td>Z60</td><td>1</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
+            <div class="detail-table-wrap">
+            <table class="detail-table">
+                <thead><tr><th>存货编码</th><th>存货名称</th><th>产品分类</th><th>当前工序</th><th>等待天数</th><th>在制件数</th></tr></thead>
+                <tbody>
+                <tr>
+                    <td>C01196294</td>
+                    <td>高速齿轮轴</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>滚齿</td>
+                    <td class="wait-high">19天</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>C01196222</td>
+                    <td>齿轮轴</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>氮化</td>
+                    <td class="wait-high">18天</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>C01196337</td>
+                    <td>齿轮轴</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>氮化</td>
+                    <td class="wait-mid">10天</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>C07000132</td>
+                    <td>主动轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>精车</td>
+                    <td class="wait-mid">7天</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>C01196058</td>
+                    <td>高速轴组件1</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>研磨</td>
+                    <td class="wait-low">6天</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>C01196415</td>
+                    <td>端面齿轴</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>精车</td>
+                    <td class="wait-low">5天</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>C01196401</td>
+                    <td>高速轴组件</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>装配</td>
+                    <td class="wait-low">4天</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>CB093021-2</td>
+                    <td>轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>精车</td>
+                    <td class="wait-low">4天</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>C07000068</td>
+                    <td>轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>精车</td>
+                    <td class="wait-low">2天</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>CC091022</td>
+                    <td>小齿轮轴</td>
+                    <td class="cat-油气">油气</td>
+                    <td>精车</td>
+                    <td class="wait-low">1天</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>C01196336</td>
+                    <td>低速齿轮轴组件</td>
+                    <td class="cat-高精高速">高精高速</td>
+                    <td>研磨</td>
+                    <td class="wait-low">1天</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>C07000067</td>
+                    <td>输入轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>精车</td>
+                    <td class="wait-low">0天</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>C07000067</td>
+                    <td>输入轴</td>
+                    <td class="cat-子件">子件</td>
+                    <td>精车</td>
+                    <td class="wait-low">0天</td>
+                    <td>4</td>
+                </tr></tbody>
+            </table>
+            </div>
+            <div class="detail-count">共 13 条明细</div>
+        </div>
+        <div class="detail-card rank-other">
+            <div class="detail-header">
+                <span class="rank-badge" style="background:#bdc3c7">4</span>
+                <strong class="detail-title">精车2</strong>
+                <span class="detail-score">瓶颈评分 141.2</span>
+            </div>
+            <div class="detail-stats">
+                <span class="stat"><b>5</b> 批次等待</span>
+                <span class="stat">平均等待 <b>17.4</b> 天</span>
+                <span class="stat">最长 <b>39</b> 天</span>
+                <span class="stat">当前在加工 <b>7</b> 款</span>
+            </div>
+            <div class="detail-from">上道工序来源：氮化(2款)、电镀(1款)、清理喷丸2(1款)、强力喷丸(1款)</div>
+            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>C26/C30</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>C26/C30</td><td>3</td></tr><tr class=""><td>C19</td><td>2</td></tr><tr class=""><td>C09</td><td>1</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
             <div class="detail-table-wrap">
             <table class="detail-table">
                 <thead><tr><th>存货编码</th><th>存货名称</th><th>产品分类</th><th>当前工序</th><th>等待天数</th><th>在制件数</th></tr></thead>
@@ -599,7 +725,7 @@
                     <td>齿轮轴</td>
                     <td class="cat-高精高速">高精高速</td>
                     <td>氮化</td>
-                    <td class="wait-high">38天</td>
+                    <td class="wait-high">39天</td>
                     <td>1</td>
                 </tr>
                 <tr>
@@ -607,15 +733,7 @@
                     <td>一二级高速轴</td>
                     <td class="cat-子件">子件</td>
                     <td>氮化</td>
-                    <td class="wait-high">37天</td>
-                    <td>1</td>
-                </tr>
-                <tr>
-                    <td>C01196359</td>
-                    <td>一二级高速轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>氮化</td>
-                    <td class="wait-high">37天</td>
+                    <td class="wait-high">38天</td>
                     <td>1</td>
                 </tr>
                 <tr>
@@ -623,7 +741,7 @@
                     <td>齿轮轴</td>
                     <td class="cat-油气">油气</td>
                     <td>清理喷丸2</td>
-                    <td class="wait-low">3天</td>
+                    <td class="wait-low">4天</td>
                     <td>2</td>
                 </tr>
                 <tr>
@@ -631,7 +749,7 @@
                     <td>小齿轮轴</td>
                     <td class="cat-油气">油气</td>
                     <td>强力喷丸</td>
-                    <td class="wait-low">3天</td>
+                    <td class="wait-low">4天</td>
                     <td>1</td>
                 </tr>
                 <tr>
@@ -639,27 +757,27 @@
                     <td>低速齿轮轴34</td>
                     <td class="cat-子件">子件</td>
                     <td>电镀</td>
-                    <td class="wait-low">1天</td>
+                    <td class="wait-low">2天</td>
                     <td>1</td>
                 </tr></tbody>
             </table>
             </div>
-            <div class="detail-count">共 6 条明细</div>
+            <div class="detail-count">共 5 条明细</div>
         </div>
         <div class="detail-card rank-other">
             <div class="detail-header">
-                <span class="rank-badge" style="background:#bdc3c7">4</span>
+                <span class="rank-badge" style="background:#bdc3c7">5</span>
                 <strong class="detail-title">加工中心</strong>
-                <span class="detail-score">瓶颈评分 146.9</span>
+                <span class="detail-score">瓶颈评分 141.1</span>
             </div>
             <div class="detail-stats">
-                <span class="stat"><b>8</b> 批次等待</span>
-                <span class="stat">平均等待 <b>9.6</b> 天</span>
-                <span class="stat">最长 <b>38</b> 天</span>
-                <span class="stat">当前在加工 <b>12</b> 款</span>
+                <span class="stat"><b>7</b> 批次等待</span>
+                <span class="stat">平均等待 <b>10.7</b> 天</span>
+                <span class="stat">最长 <b>39</b> 天</span>
+                <span class="stat">当前在加工 <b>11</b> 款</span>
             </div>
-            <div class="detail-from">上道工序来源：线切割(2款)、检测(1款)、精车(1款)、滚齿(1款)、外圆磨2(1款)</div>
-            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>X04</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>X04</td><td>9</td></tr><tr class=""><td>X08</td><td>7</td></tr><tr class=""><td>X03</td><td>7</td></tr><tr class=""><td>X11</td><td>3</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
+            <div class="detail-from">上道工序来源：外圆磨2(2款)、线切割(2款)、检测(1款)、滚齿(1款)、倒角(1款)</div>
+            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>X04</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>X04</td><td>6</td></tr><tr class=""><td>X03</td><td>5</td></tr><tr class=""><td>X11</td><td>4</td></tr><tr class=""><td>X08</td><td>3</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
             <div class="detail-table-wrap">
             <table class="detail-table">
                 <thead><tr><th>存货编码</th><th>存货名称</th><th>产品分类</th><th>当前工序</th><th>等待天数</th><th>在制件数</th></tr></thead>
@@ -669,7 +787,7 @@
                     <td>齿轮（右）</td>
                     <td class="cat-油气">油气</td>
                     <td>线切割</td>
-                    <td class="wait-high">38天</td>
+                    <td class="wait-high">39天</td>
                     <td>3</td>
                 </tr>
                 <tr>
@@ -677,7 +795,7 @@
                     <td>齿轮轴</td>
                     <td class="cat-高精高速">高精高速</td>
                     <td>检测</td>
-                    <td class="wait-high">17天</td>
+                    <td class="wait-high">18天</td>
                     <td>2</td>
                 </tr>
                 <tr>
@@ -685,39 +803,23 @@
                     <td>齿轮（左）</td>
                     <td class="cat-油气">油气</td>
                     <td>线切割</td>
-                    <td class="wait-mid">7天</td>
-                    <td>7</td>
-                </tr>
-                <tr>
-                    <td>CC092467</td>
-                    <td>花键轴</td>
-                    <td class="cat-散单">散单</td>
-                    <td>精车</td>
-                    <td class="wait-low">6天</td>
+                    <td class="wait-mid">8天</td>
                     <td>3</td>
-                </tr>
-                <tr>
-                    <td>C07116025</td>
-                    <td>驱动轴</td>
-                    <td class="cat-子件">子件</td>
-                    <td>外圆磨</td>
-                    <td class="wait-low">3天</td>
-                    <td>1</td>
                 </tr>
                 <tr>
                     <td>C01196452</td>
                     <td>输入齿轮轴</td>
                     <td class="cat-子件">子件</td>
                     <td>倒角</td>
-                    <td class="wait-low">3天</td>
-                    <td>2</td>
+                    <td class="wait-low">4天</td>
+                    <td>1</td>
                 </tr>
                 <tr>
                     <td>CC092860</td>
                     <td>齿轮</td>
                     <td class="cat-散单">散单</td>
                     <td>滚齿</td>
-                    <td class="wait-low">2天</td>
+                    <td class="wait-low">3天</td>
                     <td>6</td>
                 </tr>
                 <tr>
@@ -725,106 +827,20 @@
                     <td>高速齿轮轴</td>
                     <td class="cat-子件">子件</td>
                     <td>外圆磨2</td>
-                    <td class="wait-low">1天</td>
+                    <td class="wait-low">2天</td>
                     <td>2</td>
-                </tr></tbody>
-            </table>
-            </div>
-            <div class="detail-count">共 8 条明细</div>
-        </div>
-        <div class="detail-card rank-other">
-            <div class="detail-header">
-                <span class="rank-badge" style="background:#bdc3c7">5</span>
-                <strong class="detail-title">滚齿</strong>
-                <span class="detail-score">瓶颈评分 145.0</span>
-            </div>
-            <div class="detail-stats">
-                <span class="stat"><b>9</b> 批次等待</span>
-                <span class="stat">平均等待 <b>5.7</b> 天</span>
-                <span class="stat">最长 <b>38</b> 天</span>
-                <span class="stat">当前在加工 <b>13</b> 款</span>
-            </div>
-            <div class="detail-from">上道工序来源：精车(3款)、加工中心(2款)、检测(2款)、半精车(1款)、外圆磨(1款)</div>
-            <div class="device-block"><div class="device-title">设备负荷分布 · 瓶颈设备：<b>G02</b></div><table class="device-table"><thead><tr><th>设备</th><th>待加工件数</th></tr></thead><tbody><tr class="dev-bk"><td>G02</td><td>9</td></tr><tr class=""><td>Z-G02</td><td>6</td></tr><tr class=""><td>G22</td><td>2</td></tr><tr class=""><td>G30</td><td>1</td></tr><tr class=""><td>G14</td><td>1</td></tr></tbody></table><div class="device-note">设备映射来源：工序任务分解目录（28 个版本合并＋新品评估）；本工序待加工件数按设备汇总</div></div>
-            <div class="detail-table-wrap">
-            <table class="detail-table">
-                <thead><tr><th>存货编码</th><th>存货名称</th><th>产品分类</th><th>当前工序</th><th>等待天数</th><th>在制件数</th></tr></thead>
-                <tbody>
-                <tr>
-                    <td>C01310073</td>
-                    <td>薄壁齿圈</td>
-                    <td class="cat-散单">散单</td>
-                    <td>加工中心</td>
-                    <td class="wait-high">38天</td>
-                    <td>3</td>
                 </tr>
                 <tr>
-                    <td>C01196446</td>
+                    <td>C01196405</td>
                     <td>小齿轮轴</td>
                     <td class="cat-油气">油气</td>
-                    <td>外圆磨</td>
-                    <td class="wait-low">6天</td>
-                    <td>1</td>
-                </tr>
-                <tr>
-                    <td>CC090752</td>
-                    <td>齿轮</td>
-                    <td class="cat-散单">散单</td>
-                    <td>半精车</td>
-                    <td class="wait-low">2天</td>
-                    <td>3</td>
-                </tr>
-                <tr>
-                    <td>C01300218</td>
-                    <td>主齿轮</td>
-                    <td class="cat-子件">子件</td>
-                    <td>加工中心</td>
-                    <td class="wait-low">2天</td>
-                    <td>1</td>
-                </tr>
-                <tr>
-                    <td>C01310075</td>
-                    <td>薄壁齿圈</td>
-                    <td class="cat-散单">散单</td>
-                    <td>检测</td>
+                    <td>外圆磨2</td>
                     <td class="wait-low">1天</td>
                     <td>1</td>
-                </tr>
-                <tr>
-                    <td>C01310076</td>
-                    <td>薄壁齿圈</td>
-                    <td class="cat-散单">散单</td>
-                    <td>检测</td>
-                    <td class="wait-low">1天</td>
-                    <td>1</td>
-                </tr>
-                <tr>
-                    <td>C01196230</td>
-                    <td>齿轮轴</td>
-                    <td class="cat-高精高速">高精高速</td>
-                    <td>精车</td>
-                    <td class="wait-low">1天</td>
-                    <td>1</td>
-                </tr>
-                <tr>
-                    <td>C01300201</td>
-                    <td>齿轮</td>
-                    <td class="cat-散单">散单</td>
-                    <td>精车</td>
-                    <td class="wait-low">0天</td>
-                    <td>3</td>
-                </tr>
-                <tr>
-                    <td>C01196230</td>
-                    <td>齿轮轴</td>
-                    <td class="cat-高精高速">高精高速</td>
-                    <td>精车</td>
-                    <td class="wait-low">0天</td>
-                    <td>5</td>
                 </tr></tbody>
             </table>
             </div>
-            <div class="detail-count">共 9 条明细</div>
+            <div class="detail-count">共 7 条明细</div>
         </div>
     </div>
     <div class="section">
@@ -836,23 +852,13 @@
             </tr></thead>
             <tbody>
         <tr>
-            <td>C01300254</td>
-            <td>齿轮（右）</td>
-            <td class="cat-油气">油气</td>
-            <td>线切割</td>
-            <td>自制-完工</td>
-            <td class="proc-name">加工中心</td>
-            <td class="wait-high">38</td>
-            <td>3</td>
-        </tr>
-        <tr>
             <td>C01310073</td>
             <td>薄壁齿圈</td>
             <td class="cat-散单">散单</td>
             <td>加工中心</td>
             <td>自制-完工</td>
             <td class="proc-name">滚齿</td>
-            <td class="wait-high">38</td>
+            <td class="wait-high">39</td>
             <td>3</td>
         </tr>
         <tr>
@@ -862,7 +868,7 @@
             <td>氮化</td>
             <td>自制-完工</td>
             <td class="proc-name">精车2</td>
-            <td class="wait-high">38</td>
+            <td class="wait-high">39</td>
             <td>1</td>
         </tr>
         <tr>
@@ -872,8 +878,18 @@
             <td>外圆磨4</td>
             <td>自制-完工</td>
             <td class="proc-name">磨齿</td>
-            <td class="wait-high">37</td>
-            <td>4</td>
+            <td class="wait-high">39</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>C01300254</td>
+            <td>齿轮（右）</td>
+            <td class="cat-油气">油气</td>
+            <td>线切割</td>
+            <td>自制-完工</td>
+            <td class="proc-name">加工中心</td>
+            <td class="wait-high">39</td>
+            <td>3</td>
         </tr>
         <tr>
             <td>C01196355</td>
@@ -882,17 +898,7 @@
             <td>氮化</td>
             <td>自制-完工</td>
             <td class="proc-name">精车2</td>
-            <td class="wait-high">37</td>
-            <td>1</td>
-        </tr>
-        <tr>
-            <td>C01196359</td>
-            <td>一二级高速轴</td>
-            <td class="cat-子件">子件</td>
-            <td>氮化</td>
-            <td>自制-完工</td>
-            <td class="proc-name">精车2</td>
-            <td class="wait-high">37</td>
+            <td class="wait-high">38</td>
             <td>1</td>
         </tr>
         <tr>
@@ -902,28 +908,8 @@
             <td>调质</td>
             <td>自制-完工</td>
             <td class="proc-name">精车</td>
-            <td class="wait-high">29</td>
-            <td>6</td>
-        </tr>
-        <tr>
-            <td>C01196274</td>
-            <td>端面齿轴</td>
-            <td class="cat-高精高速">高精高速</td>
-            <td>深冷处理</td>
-            <td>自制-完工</td>
-            <td class="proc-name">精车</td>
-            <td class="wait-high">23</td>
-            <td>1</td>
-        </tr>
-        <tr>
-            <td>C07000106</td>
-            <td>轴</td>
-            <td class="cat-子件">子件</td>
-            <td>调质</td>
-            <td>自制-完工</td>
-            <td class="proc-name">精车</td>
-            <td class="wait-high">22</td>
-            <td>5</td>
+            <td class="wait-high">30</td>
+            <td>2</td>
         </tr>
         <tr>
             <td>C01196294</td>
@@ -932,7 +918,7 @@
             <td>清理喷丸2</td>
             <td>自制-完工</td>
             <td class="proc-name">精车</td>
-            <td class="wait-high">21</td>
+            <td class="wait-high">22</td>
             <td>1</td>
         </tr>
         <tr>
@@ -942,7 +928,7 @@
             <td>外圆磨</td>
             <td>自制-完工</td>
             <td class="proc-name">磨内孔</td>
-            <td class="wait-high">21</td>
+            <td class="wait-high">22</td>
             <td>19</td>
         </tr>
         <tr>
@@ -952,17 +938,7 @@
             <td>滚齿</td>
             <td>自制-完工</td>
             <td class="proc-name">渗碳淬火</td>
-            <td class="wait-high">19</td>
-            <td>2</td>
-        </tr>
-        <tr>
-            <td>C01300569</td>
-            <td>大齿轮</td>
-            <td class="cat-子件">子件</td>
-            <td>渗碳淬火</td>
-            <td>自制-完工</td>
-            <td class="proc-name">强力喷丸</td>
-            <td class="wait-high">18</td>
+            <td class="wait-high">20</td>
             <td>2</td>
         </tr>
         <tr>
@@ -972,7 +948,7 @@
             <td>滚齿</td>
             <td>自制-开工</td>
             <td class="proc-name">氮化</td>
-            <td class="wait-high">18</td>
+            <td class="wait-high">19</td>
             <td>1</td>
         </tr>
         <tr>
@@ -982,7 +958,7 @@
             <td>滚齿</td>
             <td>自制-完工</td>
             <td class="proc-name">外圆磨</td>
-            <td class="wait-high">18</td>
+            <td class="wait-high">19</td>
             <td>4</td>
         </tr>
         <tr>
@@ -992,8 +968,8 @@
             <td>调质</td>
             <td>自制-完工</td>
             <td class="proc-name">精车</td>
-            <td class="wait-high">18</td>
-            <td>5</td>
+            <td class="wait-high">19</td>
+            <td>3</td>
         </tr>
         <tr>
             <td>C14006233</td>
@@ -1002,7 +978,7 @@
             <td>精车</td>
             <td>自制-完工</td>
             <td class="proc-name">线切割</td>
-            <td class="wait-high">17</td>
+            <td class="wait-high">18</td>
             <td>3</td>
         </tr>
         <tr>
@@ -1012,8 +988,18 @@
             <td>氮化</td>
             <td>自制-完工</td>
             <td class="proc-name">磨内孔</td>
-            <td class="wait-high">17</td>
+            <td class="wait-high">18</td>
             <td>2</td>
+        </tr>
+        <tr>
+            <td>C01196222</td>
+            <td>齿轮轴</td>
+            <td class="cat-高精高速">高精高速</td>
+            <td>氮化</td>
+            <td>自制-完工</td>
+            <td class="proc-name">外圆磨</td>
+            <td class="wait-high">18</td>
+            <td>4</td>
         </tr>
         <tr>
             <td>C01196395</td>
@@ -1022,7 +1008,7 @@
             <td>检测</td>
             <td>自制-完工</td>
             <td class="proc-name">加工中心</td>
-            <td class="wait-high">17</td>
+            <td class="wait-high">18</td>
             <td>2</td>
         </tr>
         <tr>
@@ -1032,18 +1018,8 @@
             <td>调质</td>
             <td>自制-完工</td>
             <td class="proc-name">粗车</td>
-            <td class="wait-high">17</td>
-            <td>7</td>
-        </tr>
-        <tr>
-            <td>C01196222</td>
-            <td>齿轮轴</td>
-            <td class="cat-高精高速">高精高速</td>
-            <td>氮化</td>
-            <td>自制-完工</td>
-            <td class="proc-name">外圆磨</td>
-            <td class="wait-high">17</td>
-            <td>4</td>
+            <td class="wait-high">18</td>
+            <td>3</td>
         </tr>
         <tr>
             <td>C01196395</td>
@@ -1052,7 +1028,7 @@
             <td>锻造</td>
             <td>委外-开工</td>
             <td class="proc-name">调质</td>
-            <td class="wait-high">16</td>
+            <td class="wait-high">17</td>
             <td>2</td>
         </tr>
         <tr>
@@ -1062,18 +1038,8 @@
             <td>锻造</td>
             <td>委外-开工</td>
             <td class="proc-name">正火</td>
-            <td class="wait-high">16</td>
+            <td class="wait-high">17</td>
             <td>8</td>
-        </tr>
-        <tr>
-            <td>C14006137</td>
-            <td>推力环27</td>
-            <td class="cat-子件">子件</td>
-            <td>氮化</td>
-            <td>自制-完工</td>
-            <td class="proc-name">磨内孔</td>
-            <td class="wait-high">16</td>
-            <td>1</td>
         </tr>
         <tr>
             <td>C14006274</td>
@@ -1082,7 +1048,7 @@
             <td>精车</td>
             <td>自制-完工</td>
             <td class="proc-name">线切割</td>
-            <td class="wait-high">16</td>
+            <td class="wait-high">17</td>
             <td>4</td>
         </tr>
         <tr>
@@ -1092,48 +1058,98 @@
             <td>精车</td>
             <td>自制-完工</td>
             <td class="proc-name">线切割</td>
-            <td class="wait-high">16</td>
+            <td class="wait-high">17</td>
             <td>4</td>
         </tr>
         <tr>
-            <td>C01196227</td>
-            <td>齿轮轴</td>
+            <td>C01300508</td>
+            <td>大齿轮</td>
+            <td class="cat-子件">子件</td>
+            <td>调质</td>
+            <td>自制-完工</td>
+            <td class="proc-name">精车</td>
+            <td class="wait-high">15</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>C01196369</td>
+            <td>一二级高速轴</td>
+            <td class="cat-子件">子件</td>
+            <td>外圆磨3</td>
+            <td>自制-完工</td>
+            <td class="proc-name">磨齿</td>
+            <td class="wait-mid">14</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>C01196371</td>
+            <td>三四级高速轴</td>
             <td class="cat-子件">子件</td>
             <td>外圆磨2</td>
             <td>自制-完工</td>
             <td class="proc-name">磨齿</td>
-            <td class="wait-high">15</td>
+            <td class="wait-mid">14</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>CC092770</td>
+            <td>齿轮</td>
+            <td class="cat-散单">散单</td>
+            <td>滚齿</td>
+            <td>自制-完工</td>
+            <td class="proc-name">感应淬火</td>
+            <td class="wait-mid">13</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>C01196294</td>
+            <td>高速齿轮轴</td>
+            <td class="cat-高精高速">高精高速</td>
+            <td>锻造</td>
+            <td>委外-开工</td>
+            <td class="proc-name">半精车</td>
+            <td class="wait-mid">13</td>
             <td>2</td>
         </tr>
         <tr>
-            <td>C01196444</td>
-            <td>高速齿轮轴27</td>
-            <td class="cat-子件">子件</td>
-            <td>外圆磨2</td>
+            <td>C01196162</td>
+            <td>齿轮轴</td>
+            <td class="cat-油气">油气</td>
+            <td>精车2</td>
             <td>自制-完工</td>
-            <td class="proc-name">磨齿</td>
-            <td class="wait-mid">14</td>
-            <td>5</td>
+            <td class="proc-name">装配</td>
+            <td class="wait-mid">13</td>
+            <td>8</td>
         </tr>
         <tr>
-            <td>C07000067</td>
-            <td>输入轴</td>
+            <td>C07000148</td>
+            <td>输入轴#</td>
             <td class="cat-子件">子件</td>
-            <td>调质</td>
+            <td>加工中心</td>
             <td>自制-完工</td>
-            <td class="proc-name">精车</td>
-            <td class="wait-mid">14</td>
-            <td>5</td>
+            <td class="proc-name">外圆磨2</td>
+            <td class="wait-mid">10</td>
+            <td>2</td>
         </tr>
         <tr>
-            <td>C07000067</td>
-            <td>输入轴</td>
-            <td class="cat-子件">子件</td>
-            <td>调质</td>
-            <td>自制-完工</td>
-            <td class="proc-name">精车</td>
-            <td class="wait-mid">14</td>
+            <td>C01196337</td>
+            <td>齿轮轴</td>
+            <td class="cat-高精高速">高精高速</td>
+            <td>氮化</td>
+            <td>自制-开工</td>
+            <td class="proc-name">外圆磨</td>
+            <td class="wait-mid">10</td>
             <td>4</td>
+        </tr>
+        <tr>
+            <td>C01196428</td>
+            <td>低速齿轮轴43</td>
+            <td class="cat-子件">子件</td>
+            <td>激光涂覆</td>
+            <td>委外-完工</td>
+            <td class="proc-name">电镀</td>
+            <td class="wait-mid">9</td>
+            <td>1</td>
         </tr></tbody>
         </table>
     </div>
